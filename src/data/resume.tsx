@@ -66,7 +66,7 @@ const PROJECTS: readonly Project[] = [
     group: "iot",
     featured: true,
     role: "Lead engineer · top contributor (490+ commits) · leads 2–3 developers",
-    href: "https://www.hungrybulb.com",
+    href: "https://uptimelinked.com/",
     dates: "Mar 2026 – Present",
     active: true,
     description:
@@ -85,7 +85,7 @@ const PROJECTS: readonly Project[] = [
     ],
     hardware: ["3-phase power meters", "Cycle counters", "NodeMCU", "Temperature / BMS loggers"],
     links: [],
-    image: "",
+    image: "/projects/uptimelinked.jpg",
     video: "",
   },
   {
@@ -245,7 +245,7 @@ const PROJECTS: readonly Project[] = [
       "Task and project management app for teams: drag-and-drop boards and lists, quick capture, a planner for workload visibility, advanced filters with saved presets and CSV export, multiple workspaces with external collaborators, board roles, a real-time activity feed, two-way Google Calendar sync, dark mode and PWA support.",
     technologies: ["Next.js", "TypeScript", "Prisma", "Google Calendar API", "PWA"],
     links: [],
-    image: "",
+    image: "/projects/strikeoff.jpg",
     video: "",
   },
   {
