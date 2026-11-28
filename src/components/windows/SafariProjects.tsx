@@ -65,6 +65,13 @@ export function SafariProjects() {
           </div>
         )}
 
+        {!project.video && project.image && (
+          <div className="rounded-lg overflow-hidden mb-4 border border-black/10 dark:border-white/10 shadow-sm">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={project.image} alt={`${project.subtitle} screenshot`} className="w-full" loading="lazy" />
+          </div>
+        )}
+
         {/* Project Info */}
         <p className="text-[10px] font-medium uppercase tracking-wider text-neutral-400 mb-0.5">
           {project.subtitle}

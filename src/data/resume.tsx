@@ -93,7 +93,6 @@ const PROJECTS: readonly Project[] = [
     subtitle: "Intelli-Edge",
     kind: "employer",
     group: "iot",
-    featured: true,
     role: "Team build · I own the device sync, health and update paths",
     href: "https://www.hungrybulb.com",
     dates: "2026",
@@ -145,15 +144,15 @@ const PROJECTS: readonly Project[] = [
     subtitle: "UptimeLinked Energy",
     kind: "employer",
     group: "iot",
-    role: "Contributor · reports and run-time derivation",
-    href: "https://www.hungrybulb.com",
+    role: "Lead · team of 2–3 developers",
+    href: "https://energy.uptimelinked.com/",
     dates: "2026",
     active: true,
     description:
       "Energy monitoring app for factories: shift and hourly energy reports, machine run-time derived from consumption for customers with energy-only sensors, PDF and Excel exports, and alerts through a Telegram bot. A Next.js PWA over Prisma and MySQL; the ESP32 gateway firmware that feeds it lives in the same repo.",
     technologies: ["Next.js", "Prisma", "MySQL", "PWA", "Telegram Bot", "jsPDF", "ExcelJS"],
     links: [],
-    image: "",
+    image: "/projects/uptimelinked-energy.jpg",
     video: "",
   },
   {
@@ -161,8 +160,9 @@ const PROJECTS: readonly Project[] = [
     subtitle: "TaktBoard",
     kind: "employer",
     group: "iot",
-    role: "Merge lead · planned and lead the TaktBoard → UptimeLinked merge",
-    href: "https://www.hungrybulb.com",
+    featured: true,
+    role: "Forward deployed · mapped the client's production process on-site and built it solo; now leading its merge into UptimeLinked",
+    href: "https://taktboard.com/",
     dates: "2026",
     active: true,
     description:
@@ -179,7 +179,7 @@ const PROJECTS: readonly Project[] = [
       "Cloudflare R2",
     ],
     links: [],
-    image: "",
+    image: "/projects/taktboard.jpg",
     video: "",
   },
   {
@@ -187,15 +187,16 @@ const PROJECTS: readonly Project[] = [
     subtitle: "Upstream CRM",
     kind: "employer",
     group: "iot",
-    role: "Core contributor (30+ commits)",
-    href: "https://www.hungrybulb.com",
+    featured: true,
+    role: "Built solo, including Upstream AI and its multi-model LLM routing",
+    href: "https://upstreamcrm.com/",
     dates: "2026",
     active: true,
     description:
       "Sales CRM with a drag-and-drop kanban pipeline, an AI assistant (Upstream AI) that routes each request across OpenAI and Anthropic models by task complexity and drafts changes for human approval, deal lifecycle with stages and probabilities, contacts and companies, a product catalogue with margins, activities and reports. Connected to UptimeLinked through signed webhooks so support and sales share one customer record.",
     technologies: ["Next.js", "TypeScript", "MySQL", "NextAuth", "dnd-kit", "Recharts"],
     links: [],
-    image: "",
+    image: "/projects/upstream-crm.jpg",
     video: "",
   },
   {
@@ -219,6 +220,7 @@ const PROJECTS: readonly Project[] = [
     subtitle: "Melting Cost Optimiser",
     kind: "employer",
     group: "iot",
+    featured: true,
     role: "Forward deployed · gathered requirements with the client, chose the stack, built solo",
     href: "https://meltingcostoptimiser.com/",
     dates: "2026",
@@ -227,7 +229,7 @@ const PROJECTS: readonly Project[] = [
       "Cost engine for electric-arc and induction-furnace steel plants. It works out what each raw material really costs to melt — not just its invoice price — and finds the least-cost charge mix that stays inside per-material and per-grade metallurgical limits, recalculating whenever a price changes. Three portals (two plant types plus admin), company-level data isolation with admin and operator roles, Excel import/export, PDF reports and saved optimisation runs.",
     technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "ExcelJS", "PDF reports"],
     links: [],
-    image: "",
+    image: "/projects/melting-cost-optimiser.jpg",
     video: "",
   },
   {
@@ -362,10 +364,10 @@ const PROJECTS: readonly Project[] = [
     dates: "2024 – 2026",
     active: true,
     description:
-      "HR suite shipped to the App Store and Play Store: attendance with geo-fenced and trusted-Wi-Fi clock-in, biometric device sync, leave and regularisation, payroll and payslips, reimbursements and loans, a recruitment ATS, assets, helpdesk tickets, company policies, training videos and an internal social feed. Laravel backend with granular RBAC; React Native app with Redux-Saga, Firebase push, maps and PDF payslips. Improved performance by 30% for 2,000+ active users.",
+      "HR suite shipped to the App Store and Play Store: attendance with geo-fenced and trusted-Wi-Fi clock-in, biometric device sync, leave and regularisation, payroll and payslips, reimbursements and loans, a recruitment ATS, assets, helpdesk tickets, company policies, training videos and an internal social feed. Laravel backend with granular RBAC; React Native app with Redux-Saga, Firebase push, maps and PDF payslips. Improved backend performance by 40% for 2,000+ active users.",
     technologies: ["Laravel", "PHP", "MySQL", "React Native", "Redux-saga", "Firebase", "Redis", "Google Maps"],
     links: [],
-    image: "",
+    image: "/projects/zfour-hrms.jpg",
     video: "",
   },
   {
@@ -518,7 +520,23 @@ const PROJECTS: readonly Project[] = [
     ],
     image: "",
     video: "/jasoberoi.mp4",
+  },  {
+    title: "Run a family hospital's front office from one dashboard",
+    subtitle: "Multi-Speciality Hospital",
+    kind: "freelance",
+    group: "freelance",
+    role: "Built solo for a family-run hospital",
+    href: "https://github.com/sushantkr961/MultiSpecialityHospital",
+    dates: "Aug 2024 – Sep 2024",
+    active: false,
+    description:
+      "Hospital administration dashboard for a family-run multi-speciality hospital: doctor and patient records with add, edit and profile views, staff attendance, and a reusable form and table component library behind an admin sidebar layout.",
+    technologies: ["Next.js", "React", "Tailwind CSS"],
+    links: [],
+    image: "",
+    video: "",
   },
+
 
   /* ---------------------- Earlier & open source ---------------------- */
   {
@@ -825,7 +843,7 @@ export const DATA = {
       start: "Apr 2023",
       end: "Feb 2026",
       description:
-        "Promoted to project lead within a year, directing a 5-member team across 3 concurrent products. Built and shipped LoadingWalla — a logistics platform with real-time GPS tracking (Android app + website) — and an HRMS suite live on the App Store and Google Play. Improved overall application performance by 30% for 2,000+ active users (~33,000 requests/day).",
+        "Promoted to project lead within a year, directing a 5-member team across 3 concurrent products. Built and shipped LoadingWalla — a logistics platform with real-time GPS tracking (Android app + website) — and an HRMS suite live on the App Store and Google Play. Improved backend performance by 40% for 2,000+ active users (~33,000 requests/day).",
     },
   ],
   education: [

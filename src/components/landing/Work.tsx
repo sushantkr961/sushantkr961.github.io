@@ -83,6 +83,14 @@ function FeaturedCard({ p, i, wide }: { p: Project; i: number; wide: boolean }) 
             playsInline
             preload="metadata"
           />
+        ) : p.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            className="absolute inset-0 size-full object-cover object-top"
+            src={p.image}
+            alt={`${p.subtitle} screenshot`}
+            loading="lazy"
+          />
         ) : (
           <ProjectCover p={p} />
         )}
