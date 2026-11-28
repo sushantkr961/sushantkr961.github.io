@@ -13,9 +13,9 @@ const FREELANCE = [
 ];
 
 const FULLTIME = [
-  "Full-Stack / React Native / IoT lead roles",
-  "3+ years shipping, led teams of 5–6",
-  "Hybrid in New Delhi or remote",
+  "Forward Deployed, Full-Stack, AI Product & React Native roles",
+  "3.5+ years shipping, led a team of 5",
+  "Remote-first — comfortable across US / UK / EU hours",
   "Resume and references on request",
 ];
 

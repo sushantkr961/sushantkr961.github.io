@@ -38,7 +38,7 @@ export function Hero() {
               {DATA.availability.label}
             </span>
             <span className="inline-flex items-center gap-1.5 text-landing-dim">
-              <MapPin className="size-3" /> New Delhi · remote-friendly
+              <MapPin className="size-3" /> New Delhi · open to remote (US / UK / EU hours)
             </span>
           </motion.div>
 
@@ -57,12 +57,13 @@ export function Hero() {
             transition={{ ...rise.transition, delay: 0.1 }}
             className="mt-6 max-w-xl text-base leading-relaxed text-landing-muted"
           >
-            I&apos;m Sushant — a Full-Stack, React Native &amp; IoT engineer. I take
-            products from idea to the App Store, Play Store, factory floor and
-            production, then keep them running. Currently leading platform
-            engineering at Uptime Linked, and{" "}
+            I&apos;m Sushant — a Full-Stack &amp; React Native engineer who works
+            directly with clients as a forward-deployed engineer. I take products
+            from idea to the App Store, Play Store, factory floor and production,
+            including AI-powered features, then keep them running. Currently
+            Product Lead at Uptime Linked, and{" "}
             <span className="text-landing-text">taking freelance builds</span>{" "}
-            and <span className="text-landing-text">full-time conversations</span>.
+            and <span className="text-landing-text">remote full-time roles</span>.
           </motion.p>
 
           <motion.div
@@ -106,7 +107,7 @@ export function Hero() {
           </div>
           <p className="mt-3 font-mono text-[11px] leading-relaxed text-landing-dim">
             {gh.stats.totalContributions.toLocaleString()} GitHub contributions ·{" "}
-            {gh.stats.totalRepos} repos · 3+ yrs shipping
+            {gh.stats.totalRepos} repos · 3.5+ yrs shipping
           </p>
         </motion.div>
       </div>

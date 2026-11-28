@@ -65,7 +65,7 @@ const PROJECTS: readonly Project[] = [
     kind: "employer",
     group: "iot",
     featured: true,
-    role: "Lead engineer · top contributor (490+ commits) · team of 6",
+    role: "Lead engineer · top contributor (490+ commits) · leads 2–3 developers",
     href: "https://www.hungrybulb.com",
     dates: "Mar 2026 – Present",
     active: true,
@@ -192,7 +192,7 @@ const PROJECTS: readonly Project[] = [
     dates: "2026",
     active: true,
     description:
-      "Sales CRM with a drag-and-drop kanban pipeline, deal lifecycle with stages and probabilities, contacts and companies, a product catalogue with margins, activities and reports. Connected to UptimeLinked through signed webhooks so support and sales share one customer record.",
+      "Sales CRM with a drag-and-drop kanban pipeline, an AI assistant (Upstream AI) that routes each request across OpenAI and Anthropic models by task complexity and drafts changes for human approval, deal lifecycle with stages and probabilities, contacts and companies, a product catalogue with margins, activities and reports. Connected to UptimeLinked through signed webhooks so support and sales share one customer record.",
     technologies: ["Next.js", "TypeScript", "MySQL", "NextAuth", "dnd-kit", "Recharts"],
     links: [],
     image: "",
@@ -210,6 +210,38 @@ const PROJECTS: readonly Project[] = [
     description:
       "Expo companion app for the CRM: deals with role-based permissions, push notifications, secure token storage and haptics, routed with expo-router.",
     technologies: ["React Native", "Expo", "expo-router", "TanStack Query", "NativeWind"],
+    links: [],
+    image: "",
+    video: "",
+  },
+  {
+    title: "Find the cheapest furnace charge that still makes the grade",
+    subtitle: "Melting Cost Optimiser",
+    kind: "employer",
+    group: "iot",
+    role: "Forward deployed · gathered requirements with the client, chose the stack, built solo",
+    href: "https://meltingcostoptimiser.com/",
+    dates: "2026",
+    active: true,
+    description:
+      "Cost engine for electric-arc and induction-furnace steel plants. It works out what each raw material really costs to melt — not just its invoice price — and finds the least-cost charge mix that stays inside per-material and per-grade metallurgical limits, recalculating whenever a price changes. Three portals (two plant types plus admin), company-level data isolation with admin and operator roles, Excel import/export, PDF reports and saved optimisation runs.",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "ExcelJS", "PDF reports"],
+    links: [],
+    image: "",
+    video: "",
+  },
+  {
+    title: "Make sure nothing falls through the cracks",
+    subtitle: "StrikeOff",
+    kind: "employer",
+    group: "iot",
+    role: "Built solo",
+    href: "https://strikeoffapp.com/",
+    dates: "2026",
+    active: true,
+    description:
+      "Task and project management app for teams: drag-and-drop boards and lists, quick capture, a planner for workload visibility, advanced filters with saved presets and CSV export, multiple workspaces with external collaborators, board roles, a real-time activity feed, two-way Google Calendar sync, dark mode and PWA support.",
+    technologies: ["Next.js", "TypeScript", "Prisma", "Google Calendar API", "PWA"],
     links: [],
     image: "",
     video: "",
@@ -330,7 +362,7 @@ const PROJECTS: readonly Project[] = [
     dates: "2024 – 2026",
     active: true,
     description:
-      "HR suite shipped to the App Store and Play Store: attendance with geo-fenced and trusted-Wi-Fi clock-in, biometric device sync, leave and regularisation, payroll and payslips, reimbursements and loans, a recruitment ATS, assets, helpdesk tickets, company policies, training videos and an internal social feed. Laravel backend with granular RBAC; React Native app with Redux-Saga, Firebase push, maps and PDF payslips. Improved performance by 30% for 7,000+ users.",
+      "HR suite shipped to the App Store and Play Store: attendance with geo-fenced and trusted-Wi-Fi clock-in, biometric device sync, leave and regularisation, payroll and payslips, reimbursements and loans, a recruitment ATS, assets, helpdesk tickets, company policies, training videos and an internal social feed. Laravel backend with granular RBAC; React Native app with Redux-Saga, Firebase push, maps and PDF payslips. Improved performance by 30% for 2,000+ active users.",
     technologies: ["Laravel", "PHP", "MySQL", "React Native", "Redux-saga", "Firebase", "Redis", "Google Maps"],
     links: [],
     image: "",
@@ -582,9 +614,9 @@ export const DATA = {
   locationLink: "https://www.google.com/maps/place/newdelhi",
   description:
     "I build web, mobile and IoT software that ships to real users — factory sensors feeding live dashboards, logistics platforms tracking trucks in real time, HR systems live on both app stores, and custom software that runs where businesses actually work.",
-  tagline: "Full-Stack, React Native & IoT Engineer — freelance and full-time",
+  tagline: "Full-Stack & React Native Engineer · Forward Deployed · AI-powered products · Industrial IoT",
   summary:
-    "I'm a mechanical engineer turned software developer, and it shaped how I build: for reliability, efficiency, and clean interfaces. After finishing my [Mechanical Engineering degree](/#education) in 2020, I retrained through [Masai School's](#platform) full-stack program, then spent the last 3+ years shipping production apps — first at [Pantheon Digital](#designation) (2023–2026) and now as a Product Lead at [Uptime Linked](#designation), while taking on [freelance](#freelancer) product builds on the side. I've shipped apps live on both app stores, led a team of 6, and built everything from real-time GPS logistics to on-premise school ERPs.",
+    "I'm a mechanical engineer turned software developer, and it shaped how I build: for reliability, efficiency, and clean interfaces. After finishing my [Mechanical Engineering degree](/#education) in 2020, I retrained through [Masai School's](#platform) full-stack program, then spent the last 3.5+ years shipping production apps — first at [Pantheon Digital](#designation) (2023–2026) and now as a Product Lead at [Uptime Linked](#designation), while taking on [freelance](#freelancer) product builds on the side. I've shipped apps live on both app stores, led a team of 5, work directly with clients as a forward-deployed engineer, and built everything from real-time GPS logistics to on-premise school ERPs.",
   avatarUrl: "/me.png",
   skillGroups: [
     {
@@ -716,10 +748,10 @@ export const DATA = {
   },
   whatsapp: "917544909637",
   stats: [
-    { value: "7K+", label: "users served" },
-    { value: "2", label: "app stores live" },
+    { value: "2,000+", label: "active users" },
+    { value: "~50", label: "factories live" },
     { value: "20+", label: "products shipped" },
-    { value: "3+", label: "years building" },
+    { value: "3.5+", label: "years building" },
   ],
   services: [
     {
@@ -781,7 +813,7 @@ export const DATA = {
       start: "Mar 2026",
       end: "present",
       description:
-        "Lead product development across 6 platforms (2 internal, 4 global) for an Industrial IoT company, managing a team of 6 engineers from architecture to delivery. Build cross-platform mobile and web apps with React Native, React, Node.js, and TypeScript, and set the team's CI/CD and code-review standards on AWS.",
+        "Lead engineering for the Uptime Linked machine-monitoring and energy platforms, live in ~50 factories, leading 2–3 developers and reporting to the CTO. Work forward-deployed with manufacturing and steel clients — mapping their workflows on-site and shipping products such as Melting Cost Optimiser and StrikeOff end to end — and set the team's CI/CD and code-review standards on AWS.",
     },
     {
       company: "Pantheon Digital Pvt. Ltd.",
@@ -793,7 +825,7 @@ export const DATA = {
       start: "Apr 2023",
       end: "Feb 2026",
       description:
-        "Promoted to project lead within a year, directing a 5-member team across 3 concurrent products. Built and shipped LoadingWalla — a logistics platform with real-time GPS tracking (Android app + website) — and an HRMS suite live on the App Store and Google Play. Improved overall application performance by 30% for 7,000+ users (~33,000 requests/day).",
+        "Promoted to project lead within a year, directing a 5-member team across 3 concurrent products. Built and shipped LoadingWalla — a logistics platform with real-time GPS tracking (Android app + website) — and an HRMS suite live on the App Store and Google Play. Improved overall application performance by 30% for 2,000+ active users (~33,000 requests/day).",
     },
   ],
   education: [
